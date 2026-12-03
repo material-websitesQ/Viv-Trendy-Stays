@@ -22,3 +22,5 @@ The Node.js packages and server file in this repository are currently used for l
 
 3. **Preview:**
    Open `http://localhost:5670` in your browser.
+  **developer**
+  The website `https://vivtrendystays.co.ke` was developed by Keon Irasimio by Material Websites!
